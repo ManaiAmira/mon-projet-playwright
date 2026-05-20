@@ -1,5 +1,5 @@
 import {test } from "../fixtures/fixture";
-import { expect, Page } from '@playwright/test';
+import { expect } from '@playwright/test';
 
 
 test('has title', async ({ Fixture }) => {

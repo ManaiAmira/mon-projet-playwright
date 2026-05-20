@@ -5,8 +5,8 @@ export class loginPage {
 
 public TitlePage: Locator;
 public page: Page;
-private loginBtn: Locator;
-private usernameInput: Locator;
+ readonly loginBtn: Locator;
+readonly usernameInput: Locator;
 private EmailInput: Locator;
 private InscrireBtn: Locator;
 private EmailBoxBtn : Locator;

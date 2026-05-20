@@ -1,0 +1,6 @@
+{
+    "sonarlint.connectedMode.project": {
+        "connectionId": "manaiamira",
+        "projectKey": "ManaiAmira_mon-projet-playwright"
+    }
+}
